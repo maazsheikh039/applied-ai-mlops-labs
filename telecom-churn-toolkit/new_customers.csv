@@ -1,0 +1,6 @@
+customer_id,tenure_months,monthly_charges,total_charges,contract,internet_service,payment_method,support_calls,senior_citizen
+N0001,2,95.50,191.00,Month-to-month,Fiber optic,Electronic check,5,0
+N0002,60,45.20,2712.00,Two year,DSL,Bank transfer,0,0
+N0003,12,70.00,,one year,None,Mailed check,2,1
+N0004,1,,85.00,month-to-month,Fiber optic,Electronic check,6,1
+N0005,30,80.00,2400.00,One year,Satellite,Credit card,1,0
