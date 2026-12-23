@@ -1,0 +1,20 @@
+{
+  "bfs": {
+    "label": "BFS",
+    "cost": 30,
+    "expanded": 176,
+    "path_len": 31
+  },
+  "ucs": {
+    "label": "UCS (h=0)",
+    "cost": 30,
+    "expanded": 176,
+    "path_len": 31
+  },
+  "astar": {
+    "label": "A* (Manhattan)",
+    "cost": 30,
+    "expanded": 176,
+    "path_len": 31
+  }
+}
